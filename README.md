@@ -22,6 +22,8 @@ You can try a live [demo](https://zustand-demo.pmnd.rs/) and read the [docs](htt
 
 ```bash
 npm install zustand
+# or
+deno add zustand
 ```
 
 :warning: This readme is written for JavaScript users. If you are a TypeScript user, be sure to check out our [TypeScript Usage section](#typescript-usage).
